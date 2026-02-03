@@ -1,0 +1,9 @@
+
+<h1>Confirmer delete conference</h1>    
+<p>Êtes-vous sûr de vouloir supprimer cette conférence ? "{{ conference.title }}"</p>
+
+<form method="post"> 
+    {% csrf_token %}
+<button type="submit">  Confirmer delete</button>
+<button type="reset">Annuler</button>
+</form>

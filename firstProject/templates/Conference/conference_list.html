@@ -1,0 +1,21 @@
+<h1>Conference List</h1>
+
+{% for conference in conferences %}
+
+<a href="{%url 'conference-create'%}">Create New Conference</a>
+    </br>
+    <h2>
+        <a href="{% url 'conference-detail' conference.pk %}">{{ conference.name }}
+        </a>
+    </h2>
+    <p>Location: {{ conference.location }}</p>
+    <p>Theme: {{ conference.theme }}</p>
+    <p>Dates: {{ conference.start_date }} to {{ conference.end_date }}</p>
+    </br>
+
+    
+    <a href="{% url 'conference-update' conference.pk %}">Edit Conference</a>
+</br>
+    <a href="{% url 'conference-delete' conference.pk %}">Delete Conference</a>
+    <hr>
+{% endfor %}
